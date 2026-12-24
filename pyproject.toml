@@ -1,0 +1,13 @@
+[project]
+name = "boxwood-proof"
+version = "0.1.0"
+description = "How much can a position be sure to earn on every price path without jumps?"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["highspy>=1.7"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
